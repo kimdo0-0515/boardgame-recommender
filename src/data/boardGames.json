@@ -1,1 +1,1512 @@
-[]
+[
+  {
+    "id": "bgg-173346",
+    "bggId": 173346,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "7 원더스 대결",
+    "originalName": "7 Wonders Duel",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 2.2257,
+    "players": {
+      "min": 2,
+      "max": 2,
+      "best": [
+        2
+      ]
+    },
+    "tags": [],
+    "description": "공개된 카드 가운데 한 장씩 골라 문명을 발전시킵니다. 군사 또는 과학으로 즉시 승리하거나, 세 시대가 끝났을 때 점수로 승부합니다."
+  },
+  {
+    "id": "bgg-202976",
+    "bggId": 202976,
+    "type": "expansion",
+    "baseGameIds": [
+      "bgg-173346"
+    ],
+    "name": "7 원더스 대결: 판테온",
+    "originalName": "7 Wonders Duel: Pantheon",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": null,
+    "players": {
+      "min": null,
+      "max": null,
+      "best": null
+    },
+    "tags": [],
+    "description": "판테온에 신들을 모셔 각기 다른 능력을 사용합니다. 3시대에는 신들의 계통에 따라 점수를 주는 대사원 카드가 등장합니다."
+  },
+  {
+    "id": "bgg-278120",
+    "bggId": 278120,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "갓 오브 워: 카드 게임",
+    "originalName": "God of War: The Card Game",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 2.5789,
+    "players": {
+      "min": 1,
+      "max": 4,
+      "best": null
+    },
+    "tags": [],
+    "description": "크레토스와 동료들이 되어 협력합니다. 장면 카드에 그려진 위협에 맞서 손의 카드를 조합해 공격과 방어를 해결합니다."
+  },
+  {
+    "id": "bgg-174430",
+    "bggId": 174430,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "글룸헤이븐",
+    "originalName": "Gloomhaven",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 3.8699,
+    "players": {
+      "min": 1,
+      "max": 4,
+      "best": [
+        3
+      ]
+    },
+    "tags": [],
+    "description": "용병이 되어 시나리오 지도를 탐험합니다. 매 턴 능력 카드 두 장으로 이동과 공격을 조합하고, 캠페인에서 캐릭터를 성장시킵니다."
+  },
+  {
+    "id": "bgg-250337",
+    "bggId": 250337,
+    "type": "expansion",
+    "baseGameIds": [
+      "bgg-174430"
+    ],
+    "name": "글룸헤이븐: 잊힌 비술",
+    "originalName": "Gloomhaven: Forgotten Circles",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": null,
+    "players": {
+      "min": null,
+      "max": null,
+      "best": null
+    },
+    "tags": [],
+    "description": "글룸헤이븐 본편 이후의 이야기를 잇는 시나리오와 새로운 직업인 예언자를 추가합니다. 시나리오를 진행하며 지도와 규칙이 달라집니다."
+  },
+  {
+    "id": "bgg-291457",
+    "bggId": 291457,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "글룸헤이븐: 사자의 턱",
+    "originalName": "Gloomhaven: Jaws of the Lion",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 3.5779,
+    "players": {
+      "min": 1,
+      "max": 4,
+      "best": [
+        2
+      ]
+    },
+    "tags": [],
+    "description": "사자의 턱 용병단이 되어 시나리오 책 위에서 전투를 벌입니다. 도입 시나리오에서 카드 행동과 전투 규칙을 단계적으로 익힙니다."
+  },
+  {
+    "id": "bgg-435760",
+    "bggId": 435760,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "냥벽한 공간",
+    "originalName": "",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": null,
+    "players": {
+      "min": null,
+      "max": null,
+      "best": null
+    },
+    "tags": [],
+    "description": ""
+  },
+  {
+    "id": "bgg-370597",
+    "bggId": 370597,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "도망자",
+    "originalName": "Fugitive (Second Edition)",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 1.7,
+    "players": {
+      "min": 2,
+      "max": 2,
+      "best": null
+    },
+    "tags": [],
+    "description": "도망자는 숫자 카드로 은신처를 이동하며 행선지를 숨깁니다. 추적자는 남은 단서를 바탕으로 은신처 번호를 추리합니다."
+  },
+  {
+    "id": "bgg-209418",
+    "bggId": 209418,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "도미니언",
+    "originalName": "Dominion (Second Edition)",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 2.175,
+    "players": {
+      "min": 2,
+      "max": 4,
+      "best": [
+        2
+      ]
+    },
+    "tags": [],
+    "description": "동전과 행동 카드를 사서 자신만의 덱을 만듭니다. 효율적인 덱을 운영하면서 종료 시점까지 승점 카드를 모읍니다."
+  },
+  {
+    "id": "bgg-397598",
+    "bggId": 397598,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "듄: 임페리움 - 봉기",
+    "originalName": "Dune: Imperium – Uprising",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 3.5,
+    "players": {
+      "min": 1,
+      "max": 6,
+      "best": null
+    },
+    "tags": [],
+    "description": "요원을 보내 자원을 얻고 새 카드를 사서 덱을 강화합니다. 세력의 지지와 전투 보상을 노리며, 첩자와 모래벌레를 활용합니다."
+  },
+  {
+    "id": "bgg-324856",
+    "bggId": 324856,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "딥 씨 크루",
+    "originalName": "The Crew: Mission Deep Sea",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 2.0652,
+    "players": {
+      "min": 2,
+      "max": 5,
+      "best": [
+        4
+      ]
+    },
+    "tags": [],
+    "description": "트릭 테이킹으로 잠수 임무를 해결하는 협력 게임입니다. 제한된 의사소통 속에서 임무 카드에 적힌 조건을 함께 충족합니다."
+  },
+  {
+    "id": "bgg-276497",
+    "bggId": 276497,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "라 비냐",
+    "originalName": "La Viña",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 2.25,
+    "players": {
+      "min": 2,
+      "max": 5,
+      "best": null
+    },
+    "tags": [],
+    "description": "포도밭을 지나며 서로 다른 포도를 수확하고 와이너리의 주문에 맞춰 판매합니다. 앞으로 이동할 거리와 수확 기회를 저울질합니다."
+  },
+  {
+    "id": "bgg-117959",
+    "bggId": 117959,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "라스베가스",
+    "originalName": "Las Vegas",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 1.1829,
+    "players": {
+      "min": 2,
+      "max": 5,
+      "best": [
+        4
+      ]
+    },
+    "tags": [],
+    "description": "주사위를 굴린 뒤 같은 눈이 나온 주사위를 해당 카지노에 배치합니다. 동률인 플레이어가 제외되므로 다른 사람의 주사위 수를 살펴야 합니다."
+  },
+  {
+    "id": "bgg-374201",
+    "bggId": 374201,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "라타",
+    "originalName": "Lata",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 2.26,
+    "players": {
+      "min": 1,
+      "max": 4,
+      "best": null
+    },
+    "tags": [],
+    "description": "생선과 재료를 구해 통조림 생산 라인을 운영합니다. 생산 순서와 판매 타이밍을 조절해 수익을 얻습니다."
+  },
+  {
+    "id": "bgg-387780",
+    "bggId": 387780,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "랫츠 오브 위스타",
+    "originalName": "Rats of Wistar",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 3.39,
+    "players": {
+      "min": 1,
+      "max": 4,
+      "best": null
+    },
+    "tags": [],
+    "description": "실험실을 탈출한 쥐가 되어 굴을 확장하고 발명품을 만듭니다. 일꾼을 배치해 농장을 탐색하고 여러 목표를 달성합니다."
+  },
+  {
+    "id": "bgg-277085",
+    "bggId": 277085,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "러브 레터",
+    "originalName": "Love Letter",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 1.1294,
+    "players": {
+      "min": 2,
+      "max": 6,
+      "best": [
+        4
+      ]
+    },
+    "tags": [],
+    "description": "한 장을 뽑고 한 장을 내며 인물의 능력을 사용합니다. 상대 패를 추리해 탈락시키거나 라운드 끝에 높은 서열의 카드를 남깁니다."
+  },
+  {
+    "id": "bgg-50",
+    "bggId": 50,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "로스트 시티",
+    "originalName": "Lost Cities",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 1.4921,
+    "players": {
+      "min": 2,
+      "max": 2,
+      "best": [
+        2
+      ]
+    },
+    "tags": [],
+    "description": "양쪽이 색깔별로 탐험 카드를 오름차순으로 놓습니다. 탐험을 시작하면 비용이 들기 때문에 어떤 색에 투자할지와 언제 카드를 버릴지가 중요합니다."
+  },
+  {
+    "id": "bgg-39683",
+    "bggId": 39683,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "뤄양의 사람들",
+    "originalName": "At the Gates of Loyang",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 3.1248,
+    "players": {
+      "min": 1,
+      "max": 4,
+      "best": [
+        2
+      ]
+    },
+    "tags": [],
+    "description": "밭에 채소를 심고 수확해 단골과 일회성 손님의 주문을 채웁니다. 번 돈으로 번영 점수를 올리되, 뒤로 갈수록 점수 비용이 높아집니다."
+  },
+  {
+    "id": "bgg-308762",
+    "bggId": 308762,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "미스틱 베일",
+    "originalName": "Mystic Vale: Essential Edition",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": null,
+    "players": {
+      "min": 2,
+      "max": 4,
+      "best": null
+    },
+    "tags": [],
+    "description": "투명 강화 카드를 슬리브 안에 겹쳐 기존 카드의 능력을 키웁니다. 카드를 더 공개하면 보상이 늘지만 부패가 쌓이면 차례를 놓칩니다. 에센셜 에디션에는 카드와 능력을 늘리는 여러 확장이 포함됩니다."
+  },
+  {
+    "id": "bgg-371942",
+    "bggId": 371942,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "백로성",
+    "originalName": "The White Castle",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 3.04,
+    "players": {
+      "min": 1,
+      "max": 4,
+      "best": null
+    },
+    "tags": [],
+    "description": "다리에서 가져온 주사위를 배치해 히메지성의 정원사와 무사, 궁정 신하를 움직입니다. 제한된 차례 안에 이어지는 행동을 조합합니다."
+  },
+  {
+    "id": "bgg-271320",
+    "bggId": 271320,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "버건디의 성",
+    "originalName": "The Castles of Burgundy",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 2.99,
+    "players": {
+      "min": 1,
+      "max": 4,
+      "best": [
+        2
+      ]
+    },
+    "tags": [],
+    "description": "주사위로 타일을 가져오거나 영지에 배치해 가축, 도시, 항구 등을 관리합니다. 같은 종류의 구역을 완성하고 여러 타일의 효과를 연결합니다."
+  },
+  {
+    "id": "bgg-334065",
+    "bggId": 334065,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "보타닉 가든",
+    "originalName": "Verdant",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 2.07,
+    "players": {
+      "min": 1,
+      "max": 5,
+      "best": null
+    },
+    "tags": [],
+    "description": "식물과 방 타일을 골라 집 안에 배치합니다. 각 식물이 좋아하는 빛에 맞추고 돌봄 아이템을 모아 식물을 성장시킵니다."
+  },
+  {
+    "id": "bgg-224517",
+    "bggId": 224517,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "브라스: 버밍엄",
+    "originalName": "Brass: Birmingham",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 3.9058,
+    "players": {
+      "min": 2,
+      "max": 4,
+      "best": [
+        3
+      ]
+    },
+    "tags": [],
+    "description": "운하와 철도를 연결하며 공장과 탄광을 건설합니다. 석탄·철·맥주를 공급하고 산업 타일을 뒤집어 수입과 점수를 얻습니다."
+  },
+  {
+    "id": "bgg-275913",
+    "bggId": 275913,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "브뤼셀 1897",
+    "originalName": "Bruxelles 1897",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 2.9074,
+    "players": {
+      "min": 2,
+      "max": 4,
+      "best": null
+    },
+    "tags": [],
+    "description": "인물 카드를 배치해 건축, 예술품 제작, 전시 등의 행동을 합니다. 카드 배치와 돈을 관리하며 나란한 줄의 영향력과 점수를 노립니다."
+  },
+  {
+    "id": "bgg-365056",
+    "bggId": 365056,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "빌리지: 빅 박스",
+    "originalName": "Village: Big Box",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": null,
+    "players": {
+      "min": null,
+      "max": null,
+      "best": null
+    },
+    "tags": [],
+    "description": "마을 가족의 여러 세대를 운영하며 농사, 여행, 의회 등에서 업적을 남깁니다. 빅 박스에는 여관과 항구 등 추가 모듈이 함께 들어 있습니다."
+  },
+  {
+    "id": "bgg-239188",
+    "bggId": 239188,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "사건의 재구성",
+    "originalName": "Chronicles of Crime",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 2.0766,
+    "players": {
+      "min": 1,
+      "max": 4,
+      "best": [
+        2
+      ]
+    },
+    "tags": [],
+    "description": "앱으로 카드의 QR 코드를 읽어 현장을 조사하고 증인에게 단서를 제시합니다. 팀이 정보를 모아 사건의 결론을 내립니다."
+  },
+  {
+    "id": "bgg-418059",
+    "bggId": 418059,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "세티: 외계의 지성체를 찾아서",
+    "originalName": "SETI: Search for Extraterrestrial Intelligence",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 3.78,
+    "players": {
+      "min": 1,
+      "max": 4,
+      "best": null
+    },
+    "tags": [],
+    "description": "탐사선을 발사하고 별의 신호를 분석해 외계 생명체를 찾습니다. 새 기술을 연구하고, 발견한 종별 규칙에 맞춰 추가 탐사를 진행합니다."
+  },
+  {
+    "id": "bgg-345972",
+    "bggId": 345972,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "슈뢰딩거의 고양이",
+    "originalName": "Cat in the Box: Deluxe Edition",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 2.04,
+    "players": {
+      "min": 2,
+      "max": 5,
+      "best": null
+    },
+    "tags": [],
+    "description": "카드의 색깔을 그 카드를 내는 순간 정하는 트릭 테이킹 게임입니다. 이미 나온 색과 숫자의 조합은 다시 쓸 수 없어 모순이 생기지 않도록 관리합니다."
+  },
+  {
+    "id": "bgg-373106",
+    "bggId": 373106,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "스카이 팀",
+    "originalName": "Sky Team",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 2.04,
+    "players": {
+      "min": 2,
+      "max": 2,
+      "best": null
+    },
+    "tags": [],
+    "description": "조종사와 부조종사가 주사위를 배치해 기울기와 속도를 조절합니다. 관제와 착륙 장치까지 챙겨 비행기를 활주로에 내립니다."
+  },
+  {
+    "id": "bgg-423177",
+    "bggId": 423177,
+    "type": "expansion",
+    "baseGameIds": [
+      "bgg-373106"
+    ],
+    "name": "스카이 팀: 난기류 확장",
+    "originalName": "Sky Team: Turbulence",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": null,
+    "players": {
+      "min": null,
+      "max": null,
+      "best": null
+    },
+    "tags": [],
+    "description": "착륙에 영향을 주는 난기류와 새로운 절차를 추가합니다. 추가 공항 시나리오에서 달라진 조건에 맞춰 주사위를 배치합니다."
+  },
+  {
+    "id": "bgg-284083",
+    "bggId": 284083,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "스페이스 크루",
+    "originalName": "The Crew: The Quest for Planet Nine",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 1.9937,
+    "players": {
+      "min": 2,
+      "max": 5,
+      "best": [
+        4
+      ]
+    },
+    "tags": [],
+    "description": "트릭 테이킹으로 우주 탐사 임무를 완수하는 협력 게임입니다. 손패를 거의 공개하지 못하는 상황에서 지정된 사람이 목표 카드를 가져가도록 돕습니다."
+  },
+  {
+    "id": "bgg-406291",
+    "bggId": 406291,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "스플렌더: 포켓몬",
+    "originalName": "스플렌더: Pokémon (Splendor: Pokémon)",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 1.87,
+    "players": {
+      "min": 2,
+      "max": 4,
+      "best": null
+    },
+    "tags": [],
+    "description": "토큰을 모아 포켓몬 카드를 획득하고, 보유한 카드의 할인으로 다음 구매를 이어갑니다. 진화를 활용해 더 강한 포켓몬을 확보합니다."
+  },
+  {
+    "id": "bgg-375459",
+    "bggId": 375459,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "스피크이지",
+    "originalName": "Speakeasy",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 4.05,
+    "players": {
+      "min": 1,
+      "max": 4,
+      "best": null
+    },
+    "tags": [],
+    "description": "금주법 시대 맨해튼에서 밀주 사업을 운영합니다. 조직원을 배치해 술을 생산하고 운송하며, 경쟁 조직과 단속을 피해 판매 수익을 늘립니다."
+  },
+  {
+    "id": "bgg-402676",
+    "bggId": 402676,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "시티즈",
+    "originalName": "Cities",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 1.92,
+    "players": {
+      "min": 2,
+      "max": 4,
+      "best": null
+    },
+    "tags": [],
+    "description": "건물, 공원, 수역 타일을 골라 도시 구획을 채웁니다. 배치 구조와 목표 카드에 맞게 도시를 설계해 점수를 얻습니다."
+  },
+  {
+    "id": "bgg-393531",
+    "bggId": 393531,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "아를의 평원 빅박스",
+    "originalName": "Fields of Arle: Big Box",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": null,
+    "players": {
+      "min": null,
+      "max": null,
+      "best": null
+    },
+    "tags": [],
+    "description": "동프리슬란트의 농장을 운영하며 제방을 정비하고 가축을 기릅니다. 기본 게임과 차 무역을 비롯한 추가 콘텐츠를 한 상자에 담은 판본입니다."
+  },
+  {
+    "id": "bgg-415910",
+    "bggId": 415910,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "아미티스의 건축가들",
+    "originalName": "The Architects of Amytis",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 2.0,
+    "players": {
+      "min": 2,
+      "max": 2,
+      "best": null
+    },
+    "tags": [],
+    "description": "공용 판에 일꾼을 배치해 건물 타일을 가져와 도시를 만듭니다. 도시의 배치 점수와 공용 판에서 일꾼을 한 줄로 잇는 보상을 함께 노립니다."
+  },
+  {
+    "id": "bgg-363247",
+    "bggId": 363247,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "아줄: 마스터 쇼콜라티에",
+    "originalName": "Azul: Master Chocolatier",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 1.77,
+    "players": {
+      "min": 2,
+      "max": 4,
+      "best": null
+    },
+    "tags": [],
+    "description": "공방에서 초콜릿 타일을 가져와 자신의 진열대를 채웁니다. 초콜릿 배치를 완성해 점수를 얻고, 변형 규칙에서는 공방의 효과도 활용합니다."
+  },
+  {
+    "id": "bgg-359609",
+    "bggId": 359609,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "아컴호러 카드게임",
+    "originalName": "Arkham Horror: The Card Game – Revised Core Set",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 3.76,
+    "players": {
+      "min": 1,
+      "max": 4,
+      "best": null
+    },
+    "tags": [],
+    "description": "조사자 덱을 구성해 단서를 찾고 괴물에 맞서는 협력 캠페인 게임입니다. 개정 기본판에는 최대 네 명이 플레이할 수 있는 구성품이 들어 있습니다."
+  },
+  {
+    "id": "bgg-347149",
+    "bggId": 347149,
+    "type": "expansion",
+    "baseGameIds": [
+      "bgg-359609"
+    ],
+    "name": "아컴 호러: 카드 게임 - 던위치의 유산: 캠페인 확장",
+    "originalName": "Arkham Horror: The Card Game – The Dunwich Legacy: Campaign Expansion",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": null,
+    "players": {
+      "min": null,
+      "max": null,
+      "best": null
+    },
+    "tags": [],
+    "description": "던위치에서 일어나는 사건을 추적하는 캠페인 시나리오와 조우 카드를 추가합니다. 진행 중 내린 선택에 따라 이후 시나리오가 달라집니다."
+  },
+  {
+    "id": "bgg-347148",
+    "bggId": 347148,
+    "type": "expansion",
+    "baseGameIds": [
+      "bgg-359609"
+    ],
+    "name": "아컴 호러: 카드 게임 - 던위치의 유산: 조사자 확장",
+    "originalName": "Arkham Horror: The Card Game – The Dunwich Legacy: Investigator Expansion",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": null,
+    "players": {
+      "min": null,
+      "max": null,
+      "best": null
+    },
+    "tags": [],
+    "description": "던위치 배경의 조사자와 플레이어 카드를 추가합니다. 새로운 능력과 카드로 캠페인에 가져갈 조사자 덱을 구성할 수 있습니다."
+  },
+  {
+    "id": "bgg-358212",
+    "bggId": 358212,
+    "type": "expansion",
+    "baseGameIds": [
+      "bgg-359609"
+    ],
+    "name": "아컴 호러: 카드 게임 - 카르코사로 가는 길: 캠페인 확장",
+    "originalName": "Arkham Horror: The Card Game – The Path to Carcosa: Campaign Expansion",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": null,
+    "players": {
+      "min": null,
+      "max": null,
+      "best": null
+    },
+    "tags": [],
+    "description": "연극 《황색의 왕》에서 시작되는 카르코사 캠페인과 조우 카드를 추가합니다. 진행 중 쌓인 의심과 확신이 사건 전개에 영향을 줍니다."
+  },
+  {
+    "id": "bgg-358213",
+    "bggId": 358213,
+    "type": "expansion",
+    "baseGameIds": [
+      "bgg-359609"
+    ],
+    "name": "아컴 호러: 카드 게임 - 카르코사로 가는 길: 조사자 확장",
+    "originalName": "Arkham Horror: The Card Game – The Path to Carcosa: Investigator Expansion",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": null,
+    "players": {
+      "min": null,
+      "max": null,
+      "best": null
+    },
+    "tags": [],
+    "description": "카르코사 배경의 조사자와 플레이어 카드를 추가합니다. 여러 직업의 카드와 능력을 이용해 새로운 조사자 덱을 만듭니다."
+  },
+  {
+    "id": "bgg-398893",
+    "bggId": 398893,
+    "type": "expansion",
+    "baseGameIds": [
+      "bgg-359609"
+    ],
+    "name": "아컴 호러: 카드 게임 - 헴록 베일의 축일: 캠페인 확장",
+    "originalName": "Arkham Horror: The Card Game – The Feast of Hemlock Vale: Campaign Expansion",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": null,
+    "players": {
+      "min": null,
+      "max": null,
+      "best": null
+    },
+    "tags": [],
+    "description": "헴록 섬에서 제한된 시간 동안 주민들과 교류하고 이상 현상을 조사하는 캠페인을 추가합니다. 낮과 밤의 활동과 선택이 이야기 전개에 영향을 줍니다."
+  },
+  {
+    "id": "bgg-398891",
+    "bggId": 398891,
+    "type": "expansion",
+    "baseGameIds": [
+      "bgg-359609"
+    ],
+    "name": "아컴 호러: 카드 게임 - 헴록 베일의 축일: 조사자 확장",
+    "originalName": "Arkham Horror: The Card Game – The Feast of Hemlock Vale: Investigator Expansion",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": null,
+    "players": {
+      "min": null,
+      "max": null,
+      "best": null
+    },
+    "tags": [],
+    "description": "헴록 베일의 조사자와 덱 구성용 플레이어 카드를 추가합니다. 축복과 저주 토큰을 활용하거나 다른 조사자와 협력하는 덱을 구성할 수 있습니다."
+  },
+  {
+    "id": "bgg-342942",
+    "bggId": 342942,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "아크 노바",
+    "originalName": "Ark Nova",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 3.7714,
+    "players": {
+      "min": 1,
+      "max": 4,
+      "best": [
+        2
+      ]
+    },
+    "tags": [],
+    "description": "행동 카드의 강도를 조절해 우리를 짓고 동물을 들입니다. 방문객의 호응을 얻는 동시에 보전 사업을 진행해 두 점수 트랙을 맞닿게 합니다."
+  },
+  {
+    "id": "bgg-368966",
+    "bggId": 368966,
+    "type": "expansion",
+    "baseGameIds": [
+      "bgg-342942"
+    ],
+    "name": "아크 노바: 마린 월드",
+    "originalName": "Ark Nova: Marine Worlds",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": null,
+    "players": {
+      "min": null,
+      "max": null,
+      "best": null
+    },
+    "tags": [],
+    "description": "수족관과 해양 동물 카드를 추가해 동물원 운영 선택지를 넓힙니다. 대체 행동 카드와 새 동물 효과도 도입합니다."
+  },
+  {
+    "id": "bgg-5",
+    "bggId": 5,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "어콰이어",
+    "originalName": "Acquire",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 2.5031,
+    "players": {
+      "min": 2,
+      "max": 6,
+      "best": [
+        4
+      ]
+    },
+    "tags": [],
+    "description": "호텔 체인을 세우고 성장시키면서 주식을 매입합니다. 체인이 합병되면 대주주 보너스와 주식 처분으로 자산을 늘립니다."
+  },
+  {
+    "id": "bgg-231733",
+    "bggId": 231733,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "업세션",
+    "originalName": "Obsession",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 3.194,
+    "players": {
+      "min": 1,
+      "max": 4,
+      "best": [
+        2
+      ]
+    },
+    "tags": [],
+    "description": "빅토리아 시대 영국의 가문이 되어 저택을 개선하고 손님을 초대합니다. 하인과 평판을 관리하며 가문에 유리한 사교 행사를 엽니다."
+  },
+  {
+    "id": "bgg-245392",
+    "bggId": 245392,
+    "type": "expansion",
+    "baseGameIds": [
+      "bgg-231733"
+    ],
+    "name": "업세션: 웨섹스 확장",
+    "originalName": "Obsession: Wessex Expansion",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": null,
+    "players": {
+      "min": null,
+      "max": null,
+      "best": null
+    },
+    "tags": [],
+    "description": "고유한 장점을 가진 웨섹스 가문을 추가합니다. 새로운 저택 개량 타일도 사용할 수 있습니다."
+  },
+  {
+    "id": "bgg-279067",
+    "bggId": 279067,
+    "type": "expansion",
+    "baseGameIds": [
+      "bgg-231733"
+    ],
+    "name": "업세션: 위층, 아래층",
+    "originalName": "Obsession: Upstairs, Downstairs",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": null,
+    "players": {
+      "min": null,
+      "max": null,
+      "best": null
+    },
+    "tags": [],
+    "description": "가정교사, 요리사, 홀 보이, 수석 시녀 등 서로 다른 특기를 가진 하인을 추가합니다. 저택 행사에 배정할 하인의 선택이 넓어집니다."
+  },
+  {
+    "id": "bgg-406854",
+    "bggId": 406854,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "오딘",
+    "originalName": "Odin",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 1.21,
+    "players": {
+      "min": 2,
+      "max": 6,
+      "best": null
+    },
+    "tags": [],
+    "description": "색이나 숫자가 같은 카드를 묶어 앞서 나온 조합을 넘깁니다. 카드를 내고 일부를 가져오는 규칙을 활용해 먼저 손을 비웁니다."
+  },
+  {
+    "id": "bgg-182694",
+    "bggId": 182694,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "왓슨 & 홈즈",
+    "originalName": "Watson & Holmes",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 2.1875,
+    "players": {
+      "min": 2,
+      "max": 7,
+      "best": [
+        4
+      ]
+    },
+    "tags": [],
+    "description": "사건 현장을 방문해 단서를 읽고 범인과 사건의 경위를 추리합니다. 다른 탐정과 방문 순서를 경쟁하며 먼저 정확한 답을 제출합니다."
+  },
+  {
+    "id": "bgg-103343",
+    "bggId": 103343,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "왕좌의 게임",
+    "originalName": "A Game of Thrones: The Board Game (Second Edition)",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 3.7218,
+    "players": {
+      "min": 3,
+      "max": 6,
+      "best": [
+        6
+      ]
+    },
+    "tags": [],
+    "description": "웨스테로스의 가문을 맡아 비공개로 명령을 배치하고 군대를 움직입니다. 동맹, 지원, 배신을 이용해 성과 요새를 차지합니다."
+  },
+  {
+    "id": "bgg-331106",
+    "bggId": 331106,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "위쳐: 올드 월드",
+    "originalName": "The Witcher: Old World",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 2.88,
+    "players": {
+      "min": 1,
+      "max": 5,
+      "best": null
+    },
+    "tags": [],
+    "description": "위쳐 학파의 일원으로 대륙을 돌아다니며 의뢰를 해결합니다. 카드를 조합해 괴물과 싸우고 전리품을 모읍니다."
+  },
+  {
+    "id": "bgg-266192",
+    "bggId": 266192,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "윙스팬",
+    "originalName": "Wingspan",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 2.4387,
+    "players": {
+      "min": 1,
+      "max": 5,
+      "best": [
+        3
+      ]
+    },
+    "tags": [],
+    "description": "새를 서식지에 배치하고 먹이를 모으거나 알을 낳습니다. 배치한 새의 능력을 이어서 발동해 점수를 만듭니다."
+  },
+  {
+    "id": "bgg-300580",
+    "bggId": 300580,
+    "type": "expansion",
+    "baseGameIds": [
+      "bgg-266192"
+    ],
+    "name": "윙스팬: 오세아니아 확장",
+    "originalName": "Wingspan: Oceania Expansion",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": null,
+    "players": {
+      "min": null,
+      "max": null,
+      "best": null
+    },
+    "tags": [],
+    "description": "오세아니아의 새 카드와 모든 먹이 종류를 대신할 수 있는 꽃꿀을 추가합니다. 새 개인 보드와 종료 시 꽃꿀 경쟁도 도입합니다."
+  },
+  {
+    "id": "bgg-366161",
+    "bggId": 366161,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "윙스팬: 아시아",
+    "originalName": "Wingspan Asia",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 2.67,
+    "players": {
+      "min": 1,
+      "max": 2,
+      "best": null
+    },
+    "tags": [],
+    "description": "아시아의 새를 습지, 초원, 숲에 들여 자신만의 서식지를 만듭니다. 독립판은 1인 플레이를 지원하며, 두 사람이 할 때는 듀엣 지도에서 경쟁합니다."
+  },
+  {
+    "id": "bgg-162886",
+    "bggId": 162886,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "정령섬",
+    "originalName": "Spirit Island",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 4.0262,
+    "players": {
+      "min": 1,
+      "max": 4,
+      "best": [
+        2
+      ]
+    },
+    "tags": [],
+    "description": "각기 다른 능력의 섬 정령이 되어 침략자에 맞섭니다. 빠른 능력과 느린 능력의 순서를 맞춰 주민을 돕고 섬이 황폐해지는 것을 막습니다."
+  },
+  {
+    "id": "bgg-268665",
+    "bggId": 268665,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "참새작",
+    "originalName": "Suzume-Jong",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 1.75,
+    "players": {
+      "min": 2,
+      "max": 5,
+      "best": null
+    },
+    "tags": [],
+    "description": "참새가 그려진 패를 뽑고 버리며 마작과 유사한 조합을 만듭니다. 다른 사람의 버림패를 살펴 필요한 패와 조합을 결정합니다."
+  },
+  {
+    "id": "bgg-822",
+    "bggId": 822,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "카르카손",
+    "originalName": "Carcassonne",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 1.9064,
+    "players": {
+      "min": 2,
+      "max": 5,
+      "best": [
+        2
+      ]
+    },
+    "tags": [],
+    "description": "타일을 이어 도시와 도로, 수도원을 만들고 추종자를 배치합니다. 지형을 완성해 점수를 얻고 추종자를 돌려받습니다."
+  },
+  {
+    "id": "bgg-13",
+    "bggId": 13,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "카탄",
+    "originalName": "CATAN",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 2.3139,
+    "players": {
+      "min": 3,
+      "max": 4,
+      "best": [
+        4
+      ]
+    },
+    "tags": [],
+    "description": "주사위 결과로 자원을 얻고 다른 플레이어와 교환합니다. 길, 정착지, 도시를 건설해 승점을 모읍니다."
+  },
+  {
+    "id": "bgg-284936",
+    "bggId": 284936,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "카페 엑스프레소",
+    "originalName": "Café",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 1.9677,
+    "players": {
+      "min": 1,
+      "max": 4,
+      "best": null
+    },
+    "tags": [],
+    "description": "카드를 겹쳐 커피 원두를 재배하고 건조와 로스팅을 거쳐 납품합니다. 생산 설비를 연결하고 행동 효율을 높이는 배치가 중요합니다."
+  },
+  {
+    "id": "bgg-394",
+    "bggId": 394,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "카후나",
+    "originalName": "Kahuna",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 2.0541,
+    "players": {
+      "min": 2,
+      "max": 2,
+      "best": [
+        2
+      ]
+    },
+    "tags": [],
+    "description": "카드로 섬 사이에 다리를 놓습니다. 연결의 과반을 확보해 섬을 지배하면 상대의 다리를 걷어낼 수 있습니다."
+  },
+  {
+    "id": "bgg-295947",
+    "bggId": 295947,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "캐스캐디아",
+    "originalName": "Cascadia",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 1.9927,
+    "players": {
+      "min": 1,
+      "max": 4,
+      "best": [
+        2
+      ]
+    },
+    "tags": [],
+    "description": "서식지 타일과 야생동물 토큰을 한 쌍씩 골라 생태계를 만듭니다. 동물별 배치 조건을 맞추고 같은 서식지를 넓게 연결합니다."
+  },
+  {
+    "id": "bgg-281073",
+    "bggId": 281073,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "캣 레이디",
+    "originalName": "Cat Lady: Premium Edition",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 1.5,
+    "players": {
+      "min": 2,
+      "max": 4,
+      "best": null
+    },
+    "tags": [],
+    "description": "격자에서 한 줄의 카드를 가져와 고양이와 먹이, 장난감을 모읍니다. 데려온 고양이에 맞는 먹이를 마련하고 수집품으로 점수를 얻습니다. 프리미엄판에는 추가 길고양이와 나무 토큰이 들어 있습니다."
+  },
+  {
+    "id": "bgg-377061",
+    "bggId": 377061,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "커피 러시",
+    "originalName": "Coffee Rush",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 1.82,
+    "players": {
+      "min": 2,
+      "max": 4,
+      "best": null
+    },
+    "tags": [],
+    "description": "카페 직원이 되어 재료 그리드를 이동하며 필요한 재료를 모읍니다. 주문이 밀리기 전에 음료를 완성해 점수를 얻습니다."
+  },
+  {
+    "id": "bgg-411435",
+    "bggId": 411435,
+    "type": "expansion",
+    "baseGameIds": [
+      "bgg-377061"
+    ],
+    "name": "커피 러시: 케이크 타임",
+    "originalName": "Coffee Rush: Piece of Cake",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": null,
+    "players": {
+      "min": null,
+      "max": null,
+      "best": null
+    },
+    "tags": [],
+    "description": "음료 옆에 곁들일 케이크와 관련 주문을 추가합니다. 음료 재료를 모으면서 케이크를 준비할 기회도 함께 살펴야 합니다."
+  },
+  {
+    "id": "bgg-462564",
+    "bggId": 462564,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "커피 러시: 겨울",
+    "originalName": "",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": null,
+    "players": {
+      "min": null,
+      "max": null,
+      "best": null
+    },
+    "tags": [],
+    "description": ""
+  },
+  {
+    "id": "bgg-244521",
+    "bggId": 244521,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "크베들린부르크의 돌팔이 약장수",
+    "originalName": "The Quacks of Quedlinburg",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 1.9535,
+    "players": {
+      "min": 2,
+      "max": 4,
+      "best": [
+        4
+      ]
+    },
+    "tags": [],
+    "description": "주머니에서 재료 칩을 하나씩 꺼내 약을 끓입니다. 값비싼 약을 만들려면 더 뽑아야 하지만, 폭발을 일으키는 재료가 너무 많으면 손해를 봅니다."
+  },
+  {
+    "id": "bgg-409496",
+    "bggId": 409496,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "크베들린부르크의 돌팔이 약장수: 대결",
+    "originalName": "The Quacks of Quedlinburg: The Duel",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 2.25,
+    "players": {
+      "min": 2,
+      "max": 2,
+      "best": null
+    },
+    "tags": [],
+    "description": "두 약장수가 재료를 뽑아 물약을 만들며 손님들을 자기 상점 쪽으로 끌어옵니다. 재료 효과와 멈출 타이밍을 조절해 손님을 확보합니다."
+  },
+  {
+    "id": "bgg-167791",
+    "bggId": 167791,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "테라포밍 마스",
+    "originalName": "Terraforming Mars",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 3.2441,
+    "players": {
+      "min": 1,
+      "max": 5,
+      "best": [
+        3
+      ]
+    },
+    "tags": [],
+    "description": "기업을 운영하며 프로젝트 카드를 내 화성의 산소, 기온, 해양을 늘립니다. 생산력을 키우고 도시와 녹지를 건설해 점수를 얻습니다."
+  },
+  {
+    "id": "bgg-14996",
+    "bggId": 14996,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "티켓 투 라이드: 유럽",
+    "originalName": "Ticket to Ride: Europe",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 1.9317,
+    "players": {
+      "min": 2,
+      "max": 5,
+      "best": [
+        4
+      ]
+    },
+    "tags": [],
+    "description": "열차 카드를 모아 유럽 도시 사이의 노선을 차지하고 목적지 티켓을 완성합니다. 터널, 페리, 역을 활용해 막힌 연결을 해결합니다."
+  },
+  {
+    "id": "bgg-318983",
+    "bggId": 318983,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "파이윰",
+    "originalName": "Faiyum",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 3.1493,
+    "players": {
+      "min": 1,
+      "max": 5,
+      "best": [
+        2
+      ]
+    },
+    "tags": [],
+    "description": "카드를 사용해 파이윰에 농장과 길, 정착지를 건설합니다. 카드 사용 순서와 회수 시점을 관리하며 공동 지도에서 점수를 얻습니다."
+  },
+  {
+    "id": "bgg-56933",
+    "bggId": 56933,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "펭귄 파티",
+    "originalName": "Penguin Party",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 1.1392,
+    "players": {
+      "min": 2,
+      "max": 6,
+      "best": [
+        4
+      ]
+    },
+    "tags": [],
+    "description": "색깔이 같은 펭귄을 이어 피라미드를 쌓습니다. 받침이 부족하면 손의 카드를 놓지 못하므로 배치 순서를 살펴야 합니다."
+  },
+  {
+    "id": "bgg-367272",
+    "bggId": 367272,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "푸에르토리코 1897",
+    "originalName": "Puerto Rico 1897",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": null,
+    "players": {
+      "min": null,
+      "max": null,
+      "best": null
+    },
+    "tags": [],
+    "description": "푸에르토리코의 농장을 운영하며 역할을 선택해 건설, 생산, 교역, 선적을 진행합니다. 건물과 물품 선적으로 점수를 모읍니다."
+  },
+  {
+    "id": "bgg-311988",
+    "bggId": 311988,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "프로스트펑크",
+    "originalName": "Frostpunk: The Board Game",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 4.39,
+    "players": {
+      "min": 1,
+      "max": 4,
+      "best": null
+    },
+    "tags": [],
+    "description": "한파 속 도시를 운영하며 발전기를 가동하고 자원과 시민의 건강을 관리합니다. 팀이 법률과 자원 배분을 논의하며 시나리오 목표를 달성합니다."
+  },
+  {
+    "id": "bgg-290357",
+    "bggId": 290357,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "하나비: 거대한 불꽃",
+    "originalName": "Hanabi: Grands Feux",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 2.0,
+    "players": {
+      "min": 2,
+      "max": 5,
+      "best": null
+    },
+    "tags": [],
+    "description": "자신의 카드 뒷면만 보면서 서로 단서를 주고 색깔별 불꽃을 순서대로 완성합니다. 거대한 불꽃 판본에는 기본 규칙에 더할 수 있는 변형 모듈이 들어 있습니다."
+  },
+  {
+    "id": "bgg-377470",
+    "bggId": 377470,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "항해",
+    "originalName": "Sail",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 2.23,
+    "players": {
+      "min": 2,
+      "max": 2,
+      "best": null
+    },
+    "tags": [],
+    "description": "두 선원이 트릭 테이킹으로 항해하며 배를 움직입니다. 함께 카드의 조합을 맞춰 바다의 장애물과 크라켄을 피합니다."
+  },
+  {
+    "id": "bgg-59959",
+    "bggId": 59959,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "화이트채플에서 온 편지",
+    "originalName": "Letters from Whitechapel",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 2.6479,
+    "players": {
+      "min": 2,
+      "max": 6,
+      "best": [
+        2
+      ]
+    },
+    "tags": [],
+    "description": "한 사람은 잭이 되어 이동 경로를 숨기고, 나머지는 수사관으로서 단서를 수집합니다. 잭이 은신처에 도착하기 전에 위치를 좁혀 체포해야 합니다."
+  }
+]
