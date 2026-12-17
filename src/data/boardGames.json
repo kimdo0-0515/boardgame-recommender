@@ -123,17 +123,17 @@
     "type": "base",
     "baseGameIds": [],
     "name": "냥벽한 공간",
-    "originalName": "",
+    "originalName": "Purrfect Place",
     "thumbnailUrl": null,
     "imageUrl": null,
     "weight": null,
     "players": {
-      "min": null,
-      "max": null,
+      "min": 2,
+      "max": 4,
       "best": null
     },
     "tags": [],
-    "description": ""
+    "description": "고양이 카드를 뒤집거나 교체하고, 같은 숫자의 카드를 맞춰 쌓습니다. 라운드가 끝날 때 점수를 최대한 낮추는 카드 게임입니다."
   },
   {
     "id": "bgg-370597",
@@ -1287,17 +1287,17 @@
     "type": "base",
     "baseGameIds": [],
     "name": "커피 러시: 겨울",
-    "originalName": "",
+    "originalName": "Coffee Rush: Winter",
     "thumbnailUrl": null,
     "imageUrl": null,
     "weight": null,
     "players": {
-      "min": null,
-      "max": null,
+      "min": 2,
+      "max": 4,
       "best": null
     },
     "tags": [],
-    "description": ""
+    "description": "배치가 달라지는 재료 보드에서 필요한 재료를 모아 겨울 음료 주문을 완성합니다. 커피 러시 기본 게임 없이 플레이할 수 있습니다."
   },
   {
     "id": "bgg-244521",
