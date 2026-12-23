@@ -1508,5 +1508,65 @@
     },
     "tags": [],
     "description": "한 사람은 잭이 되어 이동 경로를 숨기고, 나머지는 수사관으로서 단서를 수집합니다. 잭이 은신처에 도착하기 전에 위치를 좁혀 체포해야 합니다."
+  },
+  {
+    "id": "bgg-434906",
+    "bggId": 434906,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "태그 팀",
+    "originalName": "Tag Team",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 2.12,
+    "players": {
+      "min": 2,
+      "max": 2,
+      "best": [
+        2
+      ]
+    },
+    "tags": [],
+    "description": "각자 파이터 두 명을 골라 팀을 꾸리고, 덱의 카드를 순서대로 공개해 상대와 싸웁니다. 라운드 사이에는 기존 카드의 순서를 유지한 채 새 카드를 끼워 넣어 연계 공격과 방어를 설계합니다."
+  },
+  {
+    "id": "bgg-429861",
+    "bggId": 429861,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "에이스 오브 스페이드",
+    "originalName": "Ace of Spades",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 2.11,
+    "players": {
+      "min": 1,
+      "max": 2,
+      "best": [
+        1
+      ]
+    },
+    "tags": [],
+    "description": "포커 족보를 만들어 지옥에서 온 적들과 결투하는 카드 게임입니다. 혼자 도전하거나 두 명이 협력해 카드 조합을 맞추고 적을 쓰러뜨립니다."
+  },
+  {
+    "id": "bgg-388838",
+    "bggId": 388838,
+    "type": "base",
+    "baseGameIds": [],
+    "name": "블랙 프라이데이",
+    "originalName": "Black Friday",
+    "thumbnailUrl": null,
+    "imageUrl": null,
+    "weight": 2.71,
+    "players": {
+      "min": 2,
+      "max": 5,
+      "best": [
+        4
+      ]
+    },
+    "tags": [],
+    "description": "주식을 사고팔아 현금을 마련하고, 시장이 폭락하기 전에 금을 모으는 경제 전략 게임입니다. 거래가 주가에 영향을 주므로 매매 시점과 금으로 전환하는 타이밍이 중요합니다."
   }
 ]
